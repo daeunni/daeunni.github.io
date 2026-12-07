@@ -1,4 +1,16 @@
 main:
+  - title: "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?"
+    key: videocos
+    themes: [sense, adapt]
+    authors: Shoubin Yu*, <span class="highlight"><b><u>Daeun Lee*</u></b></span>, Zun Wang, Han Lin, Yue Zhang, Mohit Bansal
+    conference_short:
+    conference: preprint
+    pdf: https://arxiv.org/abs/2611.35375
+    code: https://github.com/Yui010206/VideoCoS-code
+    page: https://videocos.github.io/
+    video: ./assets/img/videocos.mp4
+    tagline: "When do executable 3D world states help video reasoning and generation?"
+
   - title: "IndustryNav: Exploring Spatial Reasoning of Embodied Agents in Dynamic Industrial Navigation"
     key: industrynav
     themes: [act]

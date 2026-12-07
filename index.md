@@ -7,7 +7,7 @@ layout: homepage
 
 ## About Me
 
-I am a 3rd year Ph.D. student at UNC Chapel Hill (<b>[MURGe-Lab](https://murgelab.cs.unc.edu/)</b>), advised by Prof. <b>[Mohit Bansal](https://www.cs.unc.edu/~mbansal/)</b>, and have interned at <span class="text-accent-org">Adobe Research</span> and <span class="text-accent-org">Meta Superintelligence Labs</span>, joining <span class="text-accent-org">Google XR</span> in Dec 2026.
+I am a 3rd year Ph.D. student at UNC Chapel Hill (<b>[MURGe-Lab](https://murgelab.cs.unc.edu/)</b>), advised by Prof. <b>[Mohit Bansal](https://www.cs.unc.edu/~mbansal/)</b>. I have interned at <span class="text-accent-org">Adobe Research</span> (2025 Summer), <span class="text-accent-org">Meta Superintelligence Labs</span> (2026 Summer), and <span class="text-accent-org">Google XR</span> (current).
 
 </div>
 </section>
@@ -29,7 +29,8 @@ I am a 3rd year Ph.D. student at UNC Chapel Hill (<b>[MURGe-Lab](https://murgela
 
 <div class="timeline">
   <div class="timeline-year"><span class="year-label">2026</span></div>
-  <div class="timeline-item"><span class="timeline-month">Oct</span> Will join <span class="text-accent-org">Google XR</span> as a Student Researcher starting Dec 2026!</div>
+  <div class="timeline-item"><span class="timeline-month">Dec</span> Join <span class="text-accent-org">Google XR</span> as a Student Researcher!</div>
+  <div class="timeline-item"><span class="timeline-month">Dec</span> New preprint is out: check out <b><a href="https://videocos.github.io/">VideoCoS</a></b></div>
   <div class="timeline-item"><span class="timeline-month">Sep</span> StreamGaze is (re)accepted to <span class="text-accent">NeurIPS 2026</span> 🇦🇺</div>
   <div class="timeline-item"><span class="timeline-month">Jun</span> VisionCoach is accepted to <span class="text-accent">ECCV 2026</span> 🇸🇪</div>
   <div class="timeline-item"><span class="timeline-month">May</span> Join <span class="text-accent-org">Meta Superintelligence Labs</span> for 2026 Summer Research Intern!</div>

@@ -14,7 +14,9 @@
 {% for link in site.data.publications.main %}
 <li class="pub-card" id="pub-{{ link.key }}" data-themes="{{ link.themes | join: ' ' }}">
   <div class="pub-media">
-    {% if link.image %}
+    {% if link.video %}
+    <video src="{{ link.video }}" class="teaser" autoplay muted loop playsinline preload="metadata" aria-label="{{ link.key }} teaser"></video>
+    {% elsif link.image %}
     <img src="{{ link.image }}" class="teaser" alt="{{ link.key }} teaser" loading="lazy" decoding="async">
     {% endif %}
     {% if link.conference_short %}
