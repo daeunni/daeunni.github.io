@@ -30,6 +30,7 @@ main:
     conference: The 40th Neural Information Processing Systems, Evaluations and Datasets Track <b>(NeurIPS)</b>, 2026.
     pdf: https://arxiv.org/pdf/2512.01707
     code: https://github.com/daeunni/StreamGaze
+    page: https://streamgaze.github.io/
     image: ./assets/img/streamgaze_demo.gif
     notes: <span style="font-size:11px;">Also accepted to CVPR 2026 with strong scores (5/5/5) but desk-rejected after camera-ready because of coauthor's reviewing issue.</span>
     tagline: "How far current streaming video understanding to AR glasses?"
@@ -41,7 +42,8 @@ main:
     conference_short: ECCV
     conference: European Conference on Computer Vision <b>(ECCV)</b>, 2026.
     pdf: https://arxiv.org/pdf/2603.14659
-    code: https://visioncoach.github.io/
+    code: https://github.com/daeunni/VisionCoach
+    page: https://visioncoach.github.io/
     image: ./assets/img/visioncoach.gif
     tagline: "Can grounded video reasoning models self-improve via visual prompting?"
 
@@ -53,6 +55,7 @@ main:
     conference: The 64th Annual Meeting of the Association for Computational Linguistics <b>(ACL) Findings</b>, 2026.
     pdf: https://arxiv.org/pdf/2411.15115
     code: https://github.com/daeunni/VideoRepair
+    page: https://video-repair.github.io/
     image: ./assets/img/teaser_final_verylarge_v2.gif
     tagline: "Can text-to-video models detect and self-repair their own errors?"
 
@@ -64,6 +67,7 @@ main:
     conference: Empirical Methods in Natural Language Processing <b>(EMNLP) Findings</b>, 2025.
     pdf: https://arxiv.org/pdf/2506.03525
     code: https://github.com/daeunni/Video-Skill-CoT
+    page: https://video-skill-cot.github.io/
     image: ./assets/img/video-skill-cot.gif
     tagline: "Can skill-based reasoning help video models adapt across domains?"
 
@@ -75,6 +79,7 @@ main:
     conference: International Conference on Machine Learning <b>(ICML)</b>, 2024.
     pdf: https://arxiv.org/pdf/2402.08712
     code: https://github.com/daeunni/BECoTTA
+    page: https://becotta-ctta.github.io/
     image: ./assets/img/becotta_v2.png
     tagline: "Let's use mixture-of-domain experts for efficient continual test-time adaptation!"
 
