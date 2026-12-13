@@ -31,23 +31,23 @@ I am a 3rd year Ph.D. student at UNC Chapel Hill (<b>[MURGe-Lab](https://murgela
   <div class="timeline-year"><span class="year-label">2026</span></div>
   <div class="timeline-item"><span class="timeline-month">Dec</span> Invited talk at <a href="https://www.linkedin.com/feed/update/urn:li:activity:7536747518316060672/" target="_blank" rel="noopener"><span class="text-accent-org">Cohere</span></a></div>
   <div class="timeline-item"><span class="timeline-month">Dec</span> Join <span class="text-accent-org">Google XR</span> as a Student Researcher!</div>
-  <div class="timeline-item"><span class="timeline-month">Dec</span> New preprint is out: check out <b><a href="https://videocos.github.io/">VideoCoS</a></b></div>
+  <div class="timeline-item"><span class="timeline-month">Dec</span> New preprint is out: check out <b><a class="text-preprint" href="https://videocos.github.io/">VideoCoS</a></b></div>
   <div class="timeline-item"><span class="timeline-month">Sep</span> StreamGaze is (re)accepted to <span class="text-accent">NeurIPS 2026</span> 🇦🇺</div>
   <div class="timeline-item"><span class="timeline-month">Jun</span> VisionCoach is accepted to <span class="text-accent">ECCV 2026</span> 🇸🇪</div>
   <div class="timeline-item"><span class="timeline-month">May</span> Join <span class="text-accent-org">Meta Superintelligence Labs</span> for 2026 Summer Research Intern!</div>
   <div class="timeline-item"><span class="timeline-month">Apr</span> VideoRepair is accepted to <span class="text-accent">ACL 2026 Findings</span> 🌊</div>
-  <div class="timeline-item"><span class="timeline-month">Mar</span> New preprint is out: check out <b><a href="https://visioncoach.github.io/">VisionCoach</a></b></div>
+  <div class="timeline-item"><span class="timeline-month">Mar</span> New preprint is out: check out <b><a class="text-preprint" href="https://visioncoach.github.io/">VisionCoach</a></b></div>
   <div class="timeline-item"><span class="timeline-month">Feb</span> StreamGaze is accepted to <span class="text-accent">CVPR 2026</span> 🌅</div>
 
   <div class="timeline-year"><span class="year-label">2025</span></div>
-  <div class="timeline-item"><span class="timeline-month">Dec</span> New preprint is out: check out <b><a href="https://streamgaze.github.io/">StreamGaze</a></b> and <b><a href="https://arxiv.org/pdf/2511.17384">IndustryNav</a></b></div>
+  <div class="timeline-item"><span class="timeline-month">Dec</span> New preprint is out: check out <b><a class="text-preprint" href="https://streamgaze.github.io/">StreamGaze</a></b> and <b><a class="text-preprint" href="https://arxiv.org/pdf/2511.17384">IndustryNav</a></b></div>
   <div class="timeline-item"><span class="timeline-month">Aug</span> Video-Skill-CoT is accepted to <span class="text-accent">EMNLP 2025 Findings</span> 🇨🇳</div>
-  <div class="timeline-item"><span class="timeline-month">Jun</span> New preprint is out: check out <b><a href="https://video-skill-cot.github.io/">Video-Skill-CoT</a></b></div>
+  <div class="timeline-item"><span class="timeline-month">Jun</span> New preprint is out: check out <b><a class="text-preprint" href="https://video-skill-cot.github.io/">Video-Skill-CoT</a></b></div>
   <div class="timeline-item"><span class="timeline-month">May</span> Join <span class="text-accent-org">Adobe Research</span> for 2025 Summer Research Intern!</div>
   <div class="timeline-item"><span class="timeline-month">Jan</span> Invited talk at <span class="text-accent-org">Cisco</span></div>
 
   <div class="timeline-year"><span class="year-label">2024</span></div>
-  <div class="timeline-item"><span class="timeline-month">Nov</span> New preprint is out: check out <b><a href="https://video-repair.github.io/">VideoRepair</a></b></div>
+  <div class="timeline-item"><span class="timeline-month">Nov</span> New preprint is out: check out <b><a class="text-preprint" href="https://video-repair.github.io/">VideoRepair</a></b></div>
   <div class="timeline-item"><span class="timeline-month">Aug</span> Started PhD journey at the UNC Chapel Hill <span class="text-accent-org">MURGe-Lab</span> 🎓</div>
   <div class="timeline-item"><span class="timeline-month">May</span> BECoTTA is accepted to <span class="text-accent">ICML 2024</span> 🇦🇹</div>
   <div class="timeline-item"><span class="timeline-month">Apr</span> One paper is accepted to <span class="text-accent">CVPRW 2024</span> 🇺🇸</div>
