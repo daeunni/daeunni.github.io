@@ -92,9 +92,9 @@ h2::after { content: ""; flex: 1; height: 1px; margin-left: .4em; background: va
 .highlight u { text-decoration: none; }
 .text-accent { color: var(--accent); font-weight: 700; }
 .text-accent-org { color: var(--heading); font-weight: 700; }
-.text-preprint { color: #5b8db5; font-weight: 700; }
-:root[data-theme="dark"] .text-preprint { color: #a3c8e2; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .text-preprint { color: #a3c8e2; } }
+.text-preprint { color: #3f6680; font-weight: 700; background: #e0ebf2; padding: 1px 7px; border-radius: 7px; }
+:root[data-theme="dark"] .text-preprint { color: #b9d3e4; background: #22303a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .text-preprint { color: #b9d3e4; background: #22303a; } }
 
 .scroll-progress {
   position: fixed; top: 0; left: 0; height: 2px; width: 100%;
