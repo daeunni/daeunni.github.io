@@ -44,7 +44,7 @@ I am a 3rd year Ph.D. student at UNC Chapel Hill (<b>[MURGe-Lab](https://murgela
   <div class="timeline-item"><span class="timeline-month">Aug</span> Video-Skill-CoT is accepted to <span class="text-accent">EMNLP 2025 Findings</span> 🇨🇳</div>
   <div class="timeline-item"><span class="timeline-month">Jun</span> New preprint is out: check out <b><a class="text-preprint" href="https://video-skill-cot.github.io/">Video-Skill-CoT</a></b></div>
   <div class="timeline-item"><span class="timeline-month">May</span> Join <span class="text-accent-org">Adobe Research</span> for 2025 Summer Research Intern!</div>
-  <div class="timeline-item"><span class="timeline-month">Jan</span> Invited talk at <span class="text-accent-org">Cisco</span></div>
+  <div class="timeline-item"><span class="timeline-month">Jan</span> Invited talk at <a href="https://www.linkedin.com/posts/nahidalam_thrilled-to-hostdaeun-leeat-cisco-merakis-share-7285361522116116482-5Ywe/" target="_blank" rel="noopener"><span class="text-accent-org">Cisco</span></a></div>
 
   <div class="timeline-year"><span class="year-label">2024</span></div>
   <div class="timeline-item"><span class="timeline-month">Nov</span> New preprint is out: check out <b><a class="text-preprint" href="https://video-repair.github.io/">VideoRepair</a></b></div>
